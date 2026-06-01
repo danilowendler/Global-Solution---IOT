@@ -20,6 +20,8 @@ Como parte do ecossistema de rastreamento de detritos espaciais (Argus), este m�
 5. Pressione a tecla **`q`** na janela do vídeo para encerrar o sistema.
 
 ## Nomes dos Integrantes
-* [Seu Nome e RM]
-* [Nome do Integrante 2 e RM]
-* [Nome do Integrante 3 e RM]
+* Italo Caliari Silva - RM554758
+* Pedro Henrique Muzel Santos - RM 555983
+* Vitor Montemor Ismael - RM 556027
+* Júlio César Ruiz Zequin - RM554676
+* Danilo Gronski Wendler - RM 556602
